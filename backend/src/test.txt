@@ -1,0 +1,3 @@
+ 
+    const result = (rows as { total_orders: number; total_revenue: number; pending_orders: number }[])[0];
+    
